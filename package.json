@@ -1,0 +1,16 @@
+{
+  "name": "discord-fanart-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that collects fanart and uploads to Supabase",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-parser.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.44.0",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
